@@ -6,3 +6,6 @@
 
 ![image](https://user-images.githubusercontent.com/91805686/186584426-1d6a0937-c68f-44fb-a301-aa4fac6c4182.png)
 ## Error Nº 3, preguntar
+
+![image](https://user-images.githubusercontent.com/91805686/186585373-586c2060-31a7-4ab8-b0af-7b7b3b7040b0.png)
+## Error 4
